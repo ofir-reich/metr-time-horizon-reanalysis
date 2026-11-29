@@ -1,5 +1,7 @@
 # Stage 4 — Cohort selection: is the x-axis tilted?
 
+*Part of the [reanalysis](../README.md) summarised in [Robustness check of METR's time horizon trend](https://www.lesswrong.com/posts/Z5tdetbhe33dZGtk6/robustness-check-of-metr-s-time-horizon-trend).*
+
 **Status:** proposal. Unlike Stages 1–3 this cannot be done with the public export — it needs one additional field, pseudonymous baseliner IDs.
 
 ## The hypothesis

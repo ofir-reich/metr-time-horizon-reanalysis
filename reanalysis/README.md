@@ -1,5 +1,7 @@
 # Reanalysis of METR's Time Horizon data
 
+> **Write-up:** [Robustness check of METR's time horizon trend](https://www.lesswrong.com/posts/Z5tdetbhe33dZGtk6/robustness-check-of-metr-s-time-horizon-trend) (LessWrong) — a readable summary of these results.
+
 Independent reanalysis of the human-baseline side of METR's [time horizon methodology](https://arxiv.org/abs/2503.14499) ([upstream repo](https://github.com/METR/eval-analysis-public)). Everything lives in this `reanalysis/` directory; the rest of the repo is unmodified upstream.
 
 **The theme:** the x-axis of the whole methodology — `human_minutes`, how long a task takes a human expert — is a measured quantity with structure and error that the headline analysis treats as exact. We reconstruct how it was measured, quantify its uncertainty, and propagate that uncertainty through to time horizons and doubling times.

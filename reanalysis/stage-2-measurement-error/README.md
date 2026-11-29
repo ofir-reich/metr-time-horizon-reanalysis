@@ -1,5 +1,7 @@
 # Stage 2 — Measurement error in `human_minutes`
 
+*Part of the [reanalysis](../README.md) summarised in [Robustness check of METR's time horizon trend](https://www.lesswrong.com/posts/Z5tdetbhe33dZGtk6/robustness-check-of-metr-s-time-horizon-trend).*
+
 METR's methodology treats each task's `human_minutes` — how long the task takes a human expert — as an exact number known precisely. But this isn't true. There is uncertainty: for most tasks it is the geometric mean of a handful of noisy human attempts, and for some tasks it is a researcher's estimate. Even METR's bootstrap confidence intervals hold `human_minutes` fixed in every replicate, so the x-axis contributes nothing to their published uncertainty. This stage measures that missing uncertainty and pushes it through to the headline results, in four sub-analyses:
 
 | analysis                                                             | question it answers                                                              |

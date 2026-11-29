@@ -1,5 +1,7 @@
 # Stage 3 — Failed human baselines as right-censored observations
 
+*Part of the [reanalysis](../README.md) summarised in [Robustness check of METR's time horizon trend](https://www.lesswrong.com/posts/Z5tdetbhe33dZGtk6/robustness-check-of-metr-s-time-horizon-trend).*
+
 `human_minutes` is the geometric mean of the completion times of the baseliners who **succeeded**. The ones who failed are dropped — but the export still records how long they worked. A failure after 8 hours is not missing data. It is the observation **"this person's completion time exceeds 8 hours"**: a textbook **right-censored** observation.
 
 Discarding them is complete-case analysis of censored data, which biases the estimate *downwards*, because the discarded attempts are precisely the slow ones. This correction has not been done before: METR's [limitations note](https://metr.org/notes/2026-01-22-time-horizon-limitations/) lists it as open, and the existing Weibull survival work in this space models *agent* runs, not human baselines.

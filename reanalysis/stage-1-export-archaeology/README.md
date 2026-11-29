@@ -1,5 +1,7 @@
 # Stage 1 — Export archaeology: recovering per-run human baseline times
 
+*Part of the [reanalysis](../README.md) summarised in [Robustness check of METR's time horizon trend](https://www.lesswrong.com/posts/Z5tdetbhe33dZGtk6/robustness-check-of-metr-s-time-horizon-trend).*
+
 ## Bottom line
 
 - **The public export floored every HCAST and RE-Bench run duration down to a whole minute**, while the official per-task `human_minutes` — computed upstream from the unfloored times — kept full precision. On short tasks the flooring biases the recorded times down by up to about 20%.
